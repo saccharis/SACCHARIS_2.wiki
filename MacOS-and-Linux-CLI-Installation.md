@@ -50,12 +50,12 @@ software. You can learn more about using the conda package manager and virtual e
 
 The next steps are optional setup to allow the python pipeline to automatically render graph output via R. You can also use the [rsaccharis](https://github.com/saccharis/rsaccharis) rendering package independently using RStudio, which some users prefer.
 
-7. (OPTIONAL) Install R.
+5. (OPTIONAL) Install R.
         Using conda, you can do this with: 
 
    ```conda install r-base ```
 
-8. (OPTIONAL) Install "rsaccharis" rendering package in R.
+6. (OPTIONAL) Install "rsaccharis" rendering package in R.
     Activate R. CLI Command:
 
         R
@@ -74,7 +74,7 @@ The next steps are optional setup to allow the python pipeline to automatically 
 
         devtools::install_github("saccharis/rsaccharis")
 
-9. (TROUBLESHOOTING) If automatic rendering is not working, you might need to make "Rscript" available on the system PATH variable. 
+7. (TROUBLESHOOTING) If automatic rendering is not working, you might need to make "Rscript" available on the system PATH variable. 
 
     You can do this on linux by adding your R binary directory to the path by adding a line similar to this to the end of your ~/.bashrc file:
 
