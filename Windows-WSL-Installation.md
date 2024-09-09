@@ -21,7 +21,13 @@ https://www.anaconda.com/download#downloads. Most personal computers use the x86
 
     ``./Anaconda3-2024.02-1-Linux-x86_64.sh``
 
-    This should start the installation of conda and you will have to accept the licence agreement and confirm installation directory with the enter key. After installation is finished, the terminal shell must be restarted to activate conda, which can be done either by opening a new WSL CLI window or with this command:
+    This should start the installation of conda and you will have to accept the licence agreement and confirm installation directory with the enter key.
+
+> A note about `Permission denied` errors from bash:
+If you receive an error along the lines of `~bash: ./Anaconda3-2024.06-1-Linux-x86_64.sh: Permission denied` when you try to run the installer shell script, the downloaded file probably doesn't have file permissions set to allow program execution. You can change permissions to allow the file owner( i.e. your user account) to run the file by running this command in the downloaded folder: `chmod 755 Anaconda3-2024.06-1-Linux-x86_64.sh`.
+I recommend [reading up about file permissions](https://linuxhandbook.com/linux-file-permissions/) and modifying them with [the chmod command](https://linuxhandbook.com/chmod-command/), as this is a common stumbling block for beginners to the command line on linux systems.
+
+After installation is finished, the terminal shell must be restarted to activate conda, which can be done either by opening a new WSL CLI window or with this command:
 
     ``source ~/.bashrc``
 
