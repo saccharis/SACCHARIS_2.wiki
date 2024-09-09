@@ -5,6 +5,11 @@ https://www.anaconda.com/download#downloads. Most personal computers use the x86
 
     Once the download is complete, run the installer and install conda.
 
+    > A note about `Permission denied` errors from bash:
+If you receive an error along the lines of `~bash: ./Anaconda3-2024.06-1-Linux-x86_64.sh: Permission denied` when you try to run the installer shell script, the downloaded file probably doesn't have file permissions set to allow program execution. You can change permissions to allow the file owner( i.e. your user account) to run the file by running this command in the downloaded folder: `chmod 755 Anaconda3-2024.06-1-Linux-x86_64.sh`.
+I recommend [reading up about file permissions](https://linuxhandbook.com/linux-file-permissions/) and modifying them with [the chmod command](https://linuxhandbook.com/chmod-command/), as this is a common stumbling block for beginners to the command line on linux systems.
+
+
     Alternative options for conda installation include miniconda or mamba, which is left for advanced users who prefer more control over their setup and guides can be found on google or official documentation. The [mamba](https://mamba.readthedocs.io/en/latest/installation/mamba-installation.html) package manager is faster than conda at installing software, particularly helpful for older or less powerful hardware, but as it is a third party reimplementation of conda it may not be available in all institutional settings and comes with no support from the anaconda organization.
 
 2. With conda installed, we have to add the bioconda channel to be able to download SACCHARIS, instructions
