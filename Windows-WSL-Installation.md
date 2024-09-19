@@ -102,7 +102,8 @@ The next steps are optional setup to allow the python pipeline to automatically 
 
         devtools::install_github("saccharis/rsaccharis")
 
-9. (TROUBLESHOOTING) If automatic rendering is not working, you might need to make "Rscript" available on the system PATH variable. 
+9. (TROUBLESHOOTING) 
+* If automatic rendering is not working, you might need to make "Rscript" available on the system PATH variable. 
 
     You can do this by adding your R binary directory to the path by adding a line similar to this to the end of your ~/.bashrc file:
 
@@ -114,5 +115,17 @@ The next steps are optional setup to allow the python pipeline to automatically 
 
      If you don't know what this means, [here is a guide](https://www.digitalocean.com/community/tutorials/how-to-view-and-update-the-linux-path-environment-variable) explaining editing the PATH variable in more depth.
 
+* If you get an import error when trying to run `saccharis-gui`, this probably means some shared system dependencies are missing.
+
+    Example Error message:
+    `ImportError: libGL.so.1: cannot open shared object file: No such file or directory`
+
+    The solution is to install pyqt5 using your default linux OS package manager. Make sure to deactivate any conda environments you have set up before installing pyqt5 with the system package manager with this command:
+
+    ```conda deactivate```
+
+    In ubuntu, the following command should install pyqt5 and all required system dependencies:
+
+    ```sudo apt-get install python3-pyqt5```
 
 
