@@ -100,7 +100,7 @@ The next steps are optional setup to allow the python pipeline to automatically 
     Example Error message:
     `ImportError: libGL.so.1: cannot open shared object file: No such file or directory`
 
-    The solution is to install pyqt5 using your default linux OS package manager. Make sure to deactivate any conda environments you have set up before installing pyqt5 with the system package manager with this command:
+    The solution is to install pyqt5 using your default OS package manager. Make sure to deactivate any conda environments you have set up before installing pyqt5 with the system package manager with this command:
 
     ```conda deactivate```
 
