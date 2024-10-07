@@ -102,7 +102,9 @@ The next steps are optional setup to allow the python pipeline to automatically 
 
         devtools::install_github("saccharis/rsaccharis")
 
-9. (TROUBLESHOOTING) 
+## TROUBLESHOOTING
+
+
 * If automatic rendering is not working, you might need to make "Rscript" available on the system PATH variable. 
 
     You can do this by adding your R binary directory to the path by adding a line similar to this to the end of your ~/.bashrc file:
