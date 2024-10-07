@@ -1,5 +1,7 @@
 Currently Windows Subsystem for Linux (WSL) is the preferred method of using SACCHARIS on a windows machine. If you have WSL2, you can run the Graphical User Interface (GUI) if you enable graphics support on WSL after installation. This guide will walk you through installing SACCHARIS on WSL. Installation will be done via command line interface (CLI). If you are new to this method of interacting with your computer, note that commands shown in codeblocks in the guide are meant to be copied into a terminal and run using the enter key, sometimes with substitutions (e.g. folder names). In particular, words inside angled brackets, <>, are meant to be replaced by what is described in the brackets. E.g. ``echo <username>`` would be replaced by ``echo alex`` when I execute a simple example echo command (echo simply prints the value it receives back to the terminal, hence the name) on my personal computer. 
 
+## Step-by-step Installation
+
 1. First make sure you have installed Windows Subsystem for Linux (WSL). Note that WSL2 is required to use the GUI through the linux subsystem. Microsoft has an introduction to installing and using WSL here: https://learn.microsoft.com/en-us/windows/wsl/about. 
 
 2. With WSL installed, launch a WSL terminal window. This should show up in the start menu as "WSL", but if you can't find it you can also start a normal command prompt or powershell window (just search the start menu for these programs) and then launch WSL by typing the following into the command line and hitting enter:
