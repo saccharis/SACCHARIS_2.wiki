@@ -132,6 +132,7 @@ The next steps are optional setup to allow the python pipeline to automatically 
 
     ```sudo apt-get install python3-pyqt5```
 
-* If you get an error that says "cannot open display", "Error: Can't open display: :0", or similar, the following troubleshooting steps from Microsoft may help diagnose this issue when running through GUI through WSL.
+* If you get an error that says "cannot open display", `Error: Can't open display: :0`, or similar, the following troubleshooting steps from Microsoft may help diagnose this issue when running through GUI through WSL.
 https://github.com/microsoft/wslg/wiki/Diagnosing-%22cannot-open-display%22-type-issues-with-WSLg
-In particular, check that your [x11 display socket](https://github.com/microsoft/wslg/wiki/Diagnosing-%22cannot-open-display%22-type-issues-with-WSLg#x11-display-socket) is set up correctly, as incorrect x11 forwarding can cause failure to launch the GUI on WSL.
+
+    In particular, check that your [x11 display socket](https://github.com/microsoft/wslg/wiki/Diagnosing-%22cannot-open-display%22-type-issues-with-WSLg#x11-display-socket) is set up correctly, as incorrect x11 forwarding can cause failure to launch the GUI on WSL.
